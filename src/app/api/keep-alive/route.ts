@@ -5,7 +5,7 @@ import { NextResponse } from "next/server";
  * Supabase Free Tier Keep-Alive Endpoint
  * 
  * Supabase pauses free-tier databases after 7 days of inactivity.
- * This route is hit automatically by a Vercel Cron Job every 2 days
+ * Now hit by a cron-job once daily the one for vercel is deprecated.
  * to keep the database active and prevent pausing.
  */
 export async function GET() {
